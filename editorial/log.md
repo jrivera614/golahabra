@@ -230,3 +230,7 @@ Format:
 ## 2026-11-29 · daily city scan
 - Nothing new found, but the scan was incomplete for the third day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and news pages, nothing posted since 11/26.
 - Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3.
+
+## 2026-11-30 · daily city scan
+- Nothing new found, but the scan was incomplete for the fourth day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars (2024 to May 2026), nothing posted since 11/26.
+- Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3. Flagged the repeated fetch failures to Justin.
