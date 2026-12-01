@@ -240,3 +240,7 @@ Format:
 - Official votes: none added. Nov 2 and Nov 16 minutes not found yet, so the nitrous oxide and 11/16 recap drafts still have no "Official votes" section. The published 11/16 preview and election results posts don't need one.
 - Events: none added (no new Mayor's Community Calendar without a new agenda).
 - Leads / follow-ups: Dec 7 agenda (with Nov 2 and Nov 16 minutes and a new community calendar) should post around Thu 12/3.
+
+## 2026-12-01 · daily city scan
+- Nothing new found, but the scan was incomplete for the fifth day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars, nothing posted since 11/26.
+- Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3. Fetch failures already flagged to Justin 11/30.
