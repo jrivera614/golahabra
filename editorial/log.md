@@ -234,3 +234,9 @@ Format:
 ## 2026-11-30 · daily city scan
 - Nothing new found, but the scan was incomplete for the fourth day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars (2024 to May 2026), nothing posted since 11/26.
 - Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3. Flagged the repeated fetch failures to Justin.
+
+## 2026-12-01 · weekly council check
+- No council meeting yesterday. Mon 11/30 was the fifth Monday of November; regular meetings were 11/2 and 11/16, next is Mon 12/7. Search turned up no special meeting.
+- Official votes: none added. Nov 2 and Nov 16 minutes not found yet, so the nitrous oxide and 11/16 recap drafts still have no "Official votes" section. The published 11/16 preview and election results posts don't need one.
+- Events: none added (no new Mayor's Community Calendar without a new agenda).
+- Leads / follow-ups: Dec 7 agenda (with Nov 2 and Nov 16 minutes and a new community calendar) should post around Thu 12/3.
