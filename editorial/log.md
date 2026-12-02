@@ -244,3 +244,10 @@ Format:
 ## 2026-12-01 · daily city scan
 - Nothing new found, but the scan was incomplete for the fifth day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars, nothing posted since 11/26.
 - Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3. Fetch failures already flagged to Justin 11/30.
+
+## 2026-12-02 · weekly editor run
+- Published: no new events. Dec 7 council agenda and its Mayor's Community Calendar aren't posted yet (search turned up only 2025 and spring 2026 calendars; Destiny pages refused fetching). Chamber homepage has no December listings and its events calendar wouldn't load. City tree lighting page still shows 2025 only. Capistrano Lights trip (12/18) already on the calendar; Active.com listing says pre-registration is required by Dec 4.
+- Drafted: nothing new. Nothing confirmable was worth a story this week. "The Tamale Festival is back Saturday, Dec. 5" (draft since 11/25) is still waiting on Justin and the festival is this Saturday.
+- Skipped: rechecking the Tamale draft details. The festival site refused fetching, and the City's Tamale Festival page as read today shows the 12/5 date but no hours, wristband or shuttle details (11/25 run read 10 am to 8 pm on it). Tree lighting and fireworks times still not posted anywhere readable.
+- Tips inbox: no mail to hello@golahabra.com since 11/25.
+- Leads / follow-ups: El Moro Churrería is coming to 1327 W. Whittier Blvd. (La Habra Towne Center, old Smoke and Fire spot), no opening date (WhatNow, March 2026). La Guapa Taqueria Bar still no sign of opening. Dec 7 agenda (with Nov 2 and Nov 16 minutes) should post around Thu 12/3 for the nitrous oxide and 11/16 recap drafts.
