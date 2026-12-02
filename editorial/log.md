@@ -251,3 +251,7 @@ Format:
 - Skipped: rechecking the Tamale draft details. The festival site refused fetching, and the City's Tamale Festival page as read today shows the 12/5 date but no hours, wristband or shuttle details (11/25 run read 10 am to 8 pm on it). Tree lighting and fireworks times still not posted anywhere readable.
 - Tips inbox: no mail to hello@golahabra.com since 11/25.
 - Leads / follow-ups: El Moro Churrería is coming to 1327 W. Whittier Blvd. (La Habra Towne Center, old Smoke and Fire spot), no opening date (WhatNow, March 2026). La Guapa Taqueria Bar still no sign of opening. Dec 7 agenda (with Nov 2 and Nov 16 minutes) should post around Thu 12/3 for the nitrous oxide and 11/16 recap drafts.
+
+## 2026-12-02 · Justin approval
+- Published: "The Tamale Festival is back Saturday, Dec. 5" (Justin replied "publish", no edits).
+- Leads / follow-ups: add tree lighting and fireworks times if they're posted before Saturday.

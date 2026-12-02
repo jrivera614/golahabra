@@ -4,7 +4,7 @@ dek: "The 13th annual festival takes over Euclid St. from 10 am to 8 pm, with th
 date: 2026-11-25
 category: Community
 author: Go La Habra
-draft: true
+draft: false
 ---
 
 One of La Habra's biggest days of the year is almost here. The 13th annual Tamale Festival runs Saturday, Dec. 5, from 10 am to 8 pm.
