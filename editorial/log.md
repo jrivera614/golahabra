@@ -255,3 +255,7 @@ Format:
 ## 2026-12-02 · Justin approval
 - Published: "The Tamale Festival is back Saturday, Dec. 5" (Justin replied "publish", no edits).
 - Leads / follow-ups: add tree lighting and fireworks times if they're posted before Saturday.
+
+## 2026-12-02 · daily city scan
+- Nothing new found, but the scan was incomplete for the sixth day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars (2025 to May 2026); no Dec 7 agenda and nothing posted since 11/26.
+- Leads / follow-ups: next scan should recheck everything since 11/26. Dec 7 agenda (with Nov 2 and Nov 16 minutes) still pending for the nitrous oxide and 11/16 recap drafts; it should post around Thu 12/3. Fetch failures already flagged to Justin 11/30.
