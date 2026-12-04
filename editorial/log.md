@@ -270,3 +270,6 @@ Format:
 - Skipped: closed session workers' comp claim and a liability claim denial (named private people), warrants. Homepage and News Flash unchanged (only the Dec 2025 library closure). Destiny Agenda list still refused (robots.txt).
 - Note: the Dec 7 agenda has no Nov 2 or Nov 16 minutes and no nitrous oxide item, and its Mayor's Community Calendar section is a heading only (no attachment in the PDF), so no new events and no times for Breakfast with Santa (12/12), Cookies with Mrs. Claus (12/19) or New Year's Noon (12/31).
 - Leads / follow-ups: Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts; maybe on the Dec 21 agenda. Planning Commission 12/14 agenda not posted yet.
+
+## 2026-12-04 · Justin approval
+- Published: "Council set to consider East La Habra Blvd. street work and new police body cameras" (Justin replied "GO ahead", no edits).

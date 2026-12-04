@@ -4,7 +4,7 @@ dek: "Monday's meeting also brings final votes on the decorative grass watering 
 date: 2026-12-04
 category: City Hall
 author: Go La Habra
-draft: true
+draft: false
 ---
 
 The La Habra City Council meets Monday, Dec. 7, at 6:30 pm in the Council Chamber at City Hall, 100 E. La Habra Blvd. The chamber opens at 6 pm, and the meeting streams live on the city's website. Written comments go to cc@lahabraca.gov by 5 pm Monday. Here's what's on the agenda.
