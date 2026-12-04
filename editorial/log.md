@@ -264,3 +264,9 @@ Format:
 ## 2026-12-03 · daily city scan
 - Nothing new on the city site (checked since 12/2). Homepage and News Flash unchanged (only the Dec 2025 library closure). Agenda Center: no Dec 7 council agenda yet, no Nov 2 or Nov 16 minutes. Only new posting is the Community Services Commission Dec 9 agenda (posted 12/1, 6:30 pm), routine: October minutes and a review of special events. It lists Winter Youth Camp Dec 21 to 31 and a New Years Party at the Children's Museum, no times or places, so not added. Destiny Agenda list still refused (robots.txt); search surfaced nothing new.
 - Leads / follow-ups: Dec 7 agenda (with Nov 2 and Nov 16 minutes and a new Mayor's Community Calendar) is due any time now; it should give times and places for Breakfast with Santa (12/12), Cookies with Mrs. Claus (12/19) and New Year's Noon (12/31).
+
+## 2026-12-04 · daily city scan
+- Drafted: "Council set to consider East La Habra Blvd. street work and new police body cameras" (City Hall, draft: true, council-preview-2026-12-07.md), from the Dec 7 council agenda posted 12/3 at 5:46 pm on the Agenda Center.
+- Skipped: closed session workers' comp claim and a liability claim denial (named private people), warrants. Homepage and News Flash unchanged (only the Dec 2025 library closure). Destiny Agenda list still refused (robots.txt).
+- Note: the Dec 7 agenda has no Nov 2 or Nov 16 minutes and no nitrous oxide item, and its Mayor's Community Calendar section is a heading only (no attachment in the PDF), so no new events and no times for Breakfast with Santa (12/12), Cookies with Mrs. Claus (12/19) or New Year's Noon (12/31).
+- Leads / follow-ups: Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts; maybe on the Dec 21 agenda. Planning Commission 12/14 agenda not posted yet.
