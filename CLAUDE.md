@@ -42,6 +42,8 @@ Cover a sport the same way all season: add its schedule once the school or MaxPr
 
 MaxPreps is the reference, but from the cloud it can serve stale pages. Confirm a final score with MaxPreps plus one more source (a MaxPreps game recap, OC Sports Zone, CIF-SS brackets, or the school's account), or with the CIF-SS bracket alone. If sources disagree or you can't confirm, don't post it. Soccer can end in a tie; enter it as equal `us` and `them`.
 
+When sources conflict on a schedule detail (date, time, opponent, home or away), or a listed game is missing from the current season, MaxPreps decides (Justin, 12/5/2026). Use a current-season MaxPreps page (the team's own or the opponent's, showing 2026-27 or later and recently updated). Fix or remove our entry to match it and note the change in the log. If the only MaxPreps page available is stale, leave the entry and flag it.
+
 **Tips inbox:** mail to hello@golahabra.com forwards to Justin's Gmail. Search Gmail for `to:hello@golahabra.com` newer than the last log entry. Only read; never reply.
 
 ## Content formats

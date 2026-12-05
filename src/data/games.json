@@ -565,10 +565,11 @@
     "id": "sonora-boys-basketball-2026-12-18",
     "school": "sonora",
     "sport": "boys-basketball",
-    "opponent": "Diamond Bar",
+    "opponent": "Troy",
     "date": "2026-12-18",
     "home": true,
-    "status": "upcoming"
+    "status": "upcoming",
+    "time": "6:00 pm"
   },
   {
     "id": "sonora-boys-basketball-2026-12-19",
@@ -598,16 +599,6 @@
     "date": "2026-12-23",
     "time": "6:00 pm",
     "home": false,
-    "status": "upcoming"
-  },
-  {
-    "id": "sonora-boys-soccer-2026-12-02",
-    "school": "sonora",
-    "sport": "boys-soccer",
-    "opponent": "Glenn",
-    "date": "2026-12-02",
-    "time": "3:00 pm",
-    "home": true,
     "status": "upcoming"
   },
   {
@@ -724,11 +715,11 @@
     "them": 41
   },
   {
-    "id": "wchs-boys-basketball-2026-12-15",
+    "id": "wchs-boys-basketball-2026-12-14",
     "school": "wchs",
     "sport": "boys-basketball",
     "opponent": "Bellflower",
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "time": "7:00 pm",
     "home": true,
     "status": "upcoming"
@@ -868,26 +859,6 @@
     "status": "final",
     "us": 1,
     "them": 0
-  },
-  {
-    "id": "wchs-boys-soccer-2026-12-01",
-    "school": "wchs",
-    "sport": "boys-soccer",
-    "opponent": "Whittier",
-    "date": "2026-12-01",
-    "time": "2:00 pm",
-    "home": true,
-    "status": "upcoming"
-  },
-  {
-    "id": "wchs-boys-soccer-2026-12-03",
-    "school": "wchs",
-    "sport": "boys-soccer",
-    "opponent": "Trinity Classical Academy",
-    "date": "2026-12-03",
-    "time": "3:15 pm",
-    "home": false,
-    "status": "upcoming"
   },
   {
     "id": "wchs-boys-soccer-2026-12-07",
