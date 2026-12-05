@@ -288,3 +288,7 @@ Format:
 - Justin said MaxPreps is the default anchor for decisions. Added that rule to CLAUDE.md (Sports section).
 - Applied: Sonora boys basketball 12/18 changed from Diamond Bar to Troy, 6 pm (Sonora MaxPreps page). WCHS boys basketball vs Bellflower moved from 12/15 to Mon 12/14 (WC MaxPreps 26-27). Removed WCHS boys soccer vs Whittier (12/1) and at Trinity Classical (12/3), and Sonora boys soccer vs Glenn (12/2): none are on the opponents' current MaxPreps 26-27 pages.
 - Kept: WCHS boys soccer at Whitney (11/19). Whitney's MaxPreps page is still on 25-26, so MaxPreps can't settle it yet.
+
+## 2026-12-05 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars, nothing posted since 12/4.
+- Leads / follow-ups: next scan should recheck everything since 12/4. Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
