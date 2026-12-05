@@ -290,5 +290,7 @@ Format:
 - Kept: WCHS boys soccer at Whitney (11/19). Whitney's MaxPreps page is still on 25-26, so MaxPreps can't settle it yet.
 
 ## 2026-12-05 · daily city scan
-- Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and Mayor's Community Calendars, nothing posted since 12/4.
-- Leads / follow-ups: next scan should recheck everything since 12/4. Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
+- Nothing new on the city site (checked since 12/4). First pass timed out on fetch permission; rerun once Justin was available loaded the homepage, News Flash and Agenda Center. Destiny Agenda list still refused (robots.txt).
+- Homepage: News Flash still only the Dec 2025 library closure (fetch tool served a 12/3 copy of the News Flash page, but the homepage shows the same single item). Upcoming events unchanged: council 12/7 and 12/21, Planning Commission 12/14, Breakfast with Santa 12/12, Cookies with Mrs. Claus 12/19, New Year's Noon 12/31. Homepage quick links include a "Preparing for Winter Rain" page (not checked; seasonal info, not news).
+- Agenda Center: nothing posted since the Dec 7 council agenda (12/3). No Planning Commission 12/14 agenda, no Dec 21 council agenda, no Nov 2 or Nov 16 minutes. Planning Commission Jan 11, 2027 meeting is listed as cancelled (posted 11/18).
+- Leads / follow-ups: Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
