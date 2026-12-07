@@ -298,3 +298,7 @@ Format:
 ## 2026-12-06 · daily city scan
 - Nothing new on the city site (checked since 12/5). Homepage and News Flash unchanged (only the Dec 2025 library closure). Upcoming events same as 12/5 plus "Holiday: City Hall Closed" Thu 12/24 (routine). Agenda Center (fetch served a 12/5 copy): newest postings still the Dec 7 council agenda and Dec 9 Community Services Commission agenda; no Planning Commission 12/14 agenda, no Dec 21 council agenda, no Nov 2 or Nov 16 minutes. Destiny Agenda list not fetched; search surfaced only older agendas.
 - Leads / follow-ups: Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers 12/7 outcomes. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
+
+## 2026-12-07 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older agendas and pages, nothing posted since 12/5.
+- Leads / follow-ups: next scan should recheck everything since 12/5. Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers tonight's 12/7 meeting. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
