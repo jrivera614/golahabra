@@ -94,5 +94,14 @@
     "time": "Departs 2:30 pm, returns 7:30 pm",
     "place": "Departs from La Bonita Park, 1440 W. Whittier Blvd.",
     "source": "https://public.destinyhosted.com/lahabdocs/2026/CC/20261116_1133/3337_Mayor%27s_Community_Calendar_11.16.2026-FINAL%20DRAFT.pdf"
+  },
+  {
+    "id": "new-years-noon-2026",
+    "name": "New Year's Noon (balloon drop at noon; tickets required)",
+    "date": "2026-12-31",
+    "time": "10:00 am to 1:00 pm",
+    "place": "The Children's Museum at La Habra, 301 S. Euclid St.",
+    "link": "https://visit.lhcm.org/Events.aspx?display=events",
+    "source": "https://www.lahabraca.gov/1613/New-Years-Noon-2027"
   }
 ]

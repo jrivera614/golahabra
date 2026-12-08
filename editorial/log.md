@@ -308,3 +308,9 @@ Format:
 - Published: no new events. The Dec 7 agenda's Mayor's Community Calendar section is still a heading only, with no events listed.
 - Skipped: official votes. Agenda Center still shows no minutes for Nov 2, Nov 16 or Dec 7 (newest council minutes are June 1), and the Dec 7 agenda had no minutes-approval item, so the nitrous oxide and 11/16 recap drafts get no "Official votes" section yet. Left out the closed session workers' comp claim and the liability claim denial (named private person). Destiny item pages not used (refused or stale from the cloud in past runs).
 - Leads / follow-ups: Dec 21 agenda (not posted yet) may carry the Nov 2, Nov 16 and Dec 7 minutes. Commission terms ordinance needs a second reading, likely Dec 21. Breakfast with Santa (12/12), Cookies with Mrs. Claus (12/19) and New Year's Noon (12/31) still lack times and places from an official source.
+
+## 2026-12-08 · daily city scan
+- Published: New Year's Noon (Thu 12/31, 10 am to 1 pm, balloon drop at noon, Children's Museum at La Habra, 301 S. Euclid St.; tickets required) added to events from the City's New Year's Noon 2027 page.
+- Nothing else new on the city site (checked since 12/5, covering the incomplete 12/7 scan). Homepage and News Flash unchanged (only the Dec 2025 library closure; fetch served 12/7 copies). Agenda Center: nothing posted since the Dec 7 council agenda (12/3); no Planning Commission 12/14 agenda, no Dec 21 council agenda, no Nov 2, Nov 16 or Dec 7 minutes. Destiny Agenda list still refused (robots.txt).
+- Skipped: compost giveaway "tentative" Dec 12 (no time or place posted). Holiday Schedule page is generic (no 2026 dates); seasonal, not news.
+- Leads / follow-ups: Planning Commission 12/14 agenda should post around Thu 12/10. Recheck the compost page for a confirmed 12/12 giveaway. Breakfast with Santa (12/12) and Cookies with Mrs. Claus (12/19) still lack times and places.
