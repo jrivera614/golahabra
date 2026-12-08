@@ -302,3 +302,9 @@ Format:
 ## 2026-12-07 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older agendas and pages, nothing posted since 12/5.
 - Leads / follow-ups: next scan should recheck everything since 12/5. Planning Commission 12/14 agenda should post around Thu 12/10. Tuesday council recap run covers tonight's 12/7 meeting. Nov 2 and Nov 16 minutes still pending for the nitrous oxide and 11/16 recap drafts.
+
+## 2026-12-08 · weekly council check
+- Drafted: "What the La Habra council took up Dec. 7: police body cameras and final votes on the grass and zoning rules" (City Hall, draft: true, council-2026-12-07.md). Written as "set to consider" from the Agenda Center copy of the Dec 7 agenda; no minutes, press release or coverage of outcomes found.
+- Published: no new events. The Dec 7 agenda's Mayor's Community Calendar section is still a heading only, with no events listed.
+- Skipped: official votes. Agenda Center still shows no minutes for Nov 2, Nov 16 or Dec 7 (newest council minutes are June 1), and the Dec 7 agenda had no minutes-approval item, so the nitrous oxide and 11/16 recap drafts get no "Official votes" section yet. Left out the closed session workers' comp claim and the liability claim denial (named private person). Destiny item pages not used (refused or stale from the cloud in past runs).
+- Leads / follow-ups: Dec 21 agenda (not posted yet) may carry the Nov 2, Nov 16 and Dec 7 minutes. Commission terms ordinance needs a second reading, likely Dec 21. Breakfast with Santa (12/12), Cookies with Mrs. Claus (12/19) and New Year's Noon (12/31) still lack times and places from an official source.
