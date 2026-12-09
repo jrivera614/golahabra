@@ -4,7 +4,7 @@ dek: "Breakfast with Santa is Saturday, Cookies with Mrs. Claus is Dec. 19, and 
 date: 2026-12-09
 category: Community
 author: Go La Habra
-draft: true
+draft: false
 ---
 
 With the Tamale Festival behind us, the city has three more holiday events for families this month. Here's what to know.

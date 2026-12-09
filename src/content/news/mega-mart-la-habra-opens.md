@@ -4,7 +4,7 @@ dek: "The chain's first Southern California store opened Oct. 29 with a bakery, 
 date: 2026-12-09
 category: Now open
 author: Go La Habra
-draft: true
+draft: false
 ---
 
 The big empty grocery building on Imperial Highway is open again. Mega Mart, a Korean supermarket chain, opened its La Habra store on Thursday, Oct. 29, at 1610 W. Imperial Hwy., Suite 200.

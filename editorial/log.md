@@ -321,3 +321,6 @@ Format:
 - Skipped in the Mega Mart draft (single source, a realtor blog or Korea Daily only): regular hours, Nongshim backing, 48-item sushi counter, tuna shows, size, opening-day line, next to Kohl's. No Mayor's Community Calendar since 11/16 (Dec 7 section was a heading only). Chamber site had no new listings found; Burbio only. Planning Commission 12/14 agenda not found yet.
 - Tips inbox: no mail to hello@golahabra.com since 12/1.
 - Leads / follow-ups: ROL Hand Roll Bar (Kei Concepts) opened around late July/August at 1202 S. Idaho St., Suites E-F (restaurant lead for Justin and Mariana). 7-Eleven at 750 N. Harbor Blvd. was slated for late August, unconfirmed. El Moro Churrería: the Mercado González post says it's inside Mercado; WhatNow (March) says 1327 W. Whittier Blvd. Worth checking whether that's one spot or two. La Guapa Taqueria Bar still unconfirmed. Compost giveaway 12/12 not on the City homepage.
+
+## 2026-12-09 · Justin approval
+- Published: "Mega Mart, a Korean grocery store, fills the old Amazon Fresh on Imperial Hwy." and "Santa, cookies and a noon balloon drop: La Habra's December family events" (Justin replied "Publish", no edits).
