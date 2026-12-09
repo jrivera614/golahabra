@@ -324,3 +324,4 @@ Format:
 
 ## 2026-12-09 · Justin approval
 - Published: "Mega Mart, a Korean grocery store, fills the old Amazon Fresh on Imperial Hwy." and "Santa, cookies and a noon balloon drop: La Habra's December family events" (Justin replied "Publish", no edits).
+- Deploy: Cloudflare Workers Build for 0a68cdd succeeded and both posts are in the local build, but two fetches of golahabra.com/news/ still showed the old list (fetch tool has served stale copies before). Live check not confirmed; next run should recheck.
