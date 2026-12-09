@@ -325,3 +325,7 @@ Format:
 ## 2026-12-09 · Justin approval
 - Published: "Mega Mart, a Korean grocery store, fills the old Amazon Fresh on Imperial Hwy." and "Santa, cookies and a noon balloon drop: La Habra's December family events" (Justin replied "Publish", no edits).
 - Deploy: Cloudflare Workers Build for 0a68cdd succeeded and both posts are in the local build, but two fetches of golahabra.com/news/ still showed the old list (fetch tool has served stale copies before). Live check not confirmed; next run should recheck.
+
+## 2026-12-09 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and golahabra.com/news/ fetches all failed (fetch permission not answered in time). Web search surfaced only older agendas and calendars, nothing posted since 12/8.
+- Leads / follow-ups: next scan should recheck everything since 12/8. Planning Commission 12/14 agenda should post around Thu 12/10. Live check of the Mega Mart and December family events posts still not confirmed. Recheck the compost page for a 12/12 giveaway. Nov 2, Nov 16 and Dec 7 minutes still pending.
