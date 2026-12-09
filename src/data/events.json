@@ -103,5 +103,22 @@
     "place": "The Children's Museum at La Habra, 301 S. Euclid St.",
     "link": "https://visit.lhcm.org/Events.aspx?display=events",
     "source": "https://www.lahabraca.gov/1613/New-Years-Noon-2027"
+  },
+  {
+    "id": "breakfast-with-santa-2026",
+    "name": "Breakfast with Santa (three seatings, including a sensory-friendly one at 8 am)",
+    "date": "2026-12-12",
+    "time": "8:00 am to 1:00 pm",
+    "place": "La Habra Community Center, 101 W. La Habra Blvd.",
+    "link": "https://fcmlh.org/event/santa/",
+    "source": "https://lahabraca.gov/Calendar.aspx?EID=5054"
+  },
+  {
+    "id": "cookies-with-mrs-claus-2026",
+    "name": "Cookies with Mrs. Claus (two sessions, $5 per person)",
+    "date": "2026-12-19",
+    "place": "The Children's Museum at La Habra, 301 S. Euclid St.",
+    "link": "https://www.lhcm.org/349/Childrens-Museum",
+    "source": "https://lahabraca.gov/Calendar.aspx?EID=5053"
   }
 ]
