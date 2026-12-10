@@ -329,3 +329,8 @@ Format:
 ## 2026-12-09 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and golahabra.com/news/ fetches all failed (fetch permission not answered in time). Web search surfaced only older agendas and calendars, nothing posted since 12/8.
 - Leads / follow-ups: next scan should recheck everything since 12/8. Planning Commission 12/14 agenda should post around Thu 12/10. Live check of the Mega Mart and December family events posts still not confirmed. Recheck the compost page for a 12/12 giveaway. Nov 2, Nov 16 and Dec 7 minutes still pending.
+
+## 2026-12-10 · daily city scan
+- Nothing new worth a story on the city site (checked since 12/8, covering the incomplete 12/9 scan). Homepage and News Flash unchanged (only the Dec 2025 library closure; News Flash served a 12/7 copy). Agenda Center: nothing posted since the Dec 7 council agenda (12/3) and Dec 9 Community Services Commission agenda; no Planning Commission 12/14 agenda, no Dec 21 council agenda, no Nov 2, Nov 16 or Dec 7 minutes.
+- Skipped: homepage calendar now lists "City Hall Closed - Winter Recess" Thu 12/24 to Thu 12/31 (routine holiday closure, calendar entry only). Compost giveaway still "tentative" Dec 12 with no time or place on the City's compost page, so not added.
+- Leads / follow-ups: Planning Commission 12/14 agenda is late; recheck tomorrow (it may be cancelled). Live check of the Mega Mart and December family events posts not done this run. Nov 2, Nov 16 and Dec 7 minutes still pending, maybe with the Dec 21 agenda.
