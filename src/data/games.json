@@ -444,9 +444,10 @@
     "sport": "girls-soccer",
     "opponent": "Rosemead",
     "date": "2026-12-07",
-    "time": "5:00 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 11,
+    "them": 0
   },
   {
     "id": "lhhs-girls-soccer-2026-12-09",
@@ -464,9 +465,10 @@
     "sport": "girls-soccer",
     "opponent": "Temple City",
     "date": "2026-12-10",
-    "time": "3:45 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 3,
+    "them": 3
   },
   {
     "id": "lhhs-girls-soccer-2026-12-14",
@@ -557,9 +559,10 @@
     "sport": "boys-basketball",
     "opponent": "O'Connor",
     "date": "2026-12-05",
-    "time": "12:00 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 69,
+    "them": 74
   },
   {
     "id": "sonora-boys-basketball-2026-12-18",
@@ -592,16 +595,6 @@
     "status": "upcoming"
   },
   {
-    "id": "sonora-boys-basketball-2026-12-23",
-    "school": "sonora",
-    "sport": "boys-basketball",
-    "opponent": "Whittier",
-    "date": "2026-12-23",
-    "time": "6:00 pm",
-    "home": false,
-    "status": "upcoming"
-  },
-  {
     "id": "sonora-boys-soccer-2026-12-04",
     "school": "sonora",
     "sport": "boys-soccer",
@@ -618,19 +611,10 @@
     "sport": "boys-soccer",
     "opponent": "Northwood",
     "date": "2026-12-07",
-    "time": "3:00 pm",
     "home": true,
-    "status": "upcoming"
-  },
-  {
-    "id": "sonora-girls-soccer-2026-12-01",
-    "school": "sonora",
-    "sport": "girls-soccer",
-    "opponent": "Wilson",
-    "date": "2026-12-01",
-    "time": "5:15 pm",
-    "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 2
   },
   {
     "id": "sonora-girls-soccer-2026-12-03",
@@ -649,9 +633,10 @@
     "sport": "girls-soccer",
     "opponent": "Brea Olinda",
     "date": "2026-12-08",
-    "time": "4:45 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 3,
+    "them": 1
   },
   {
     "id": "sonora-girls-soccer-2026-12-10",
@@ -659,9 +644,10 @@
     "sport": "girls-soccer",
     "opponent": "Diamond Bar",
     "date": "2026-12-10",
-    "time": "6:30 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 0
   },
   {
     "id": "sonora-girls-soccer-2026-12-17",
@@ -741,9 +727,10 @@
     "sport": "girls-basketball",
     "opponent": "Linfield Christian",
     "date": "2026-12-08",
-    "time": "6:00 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 48,
+    "them": 30
   },
   {
     "id": "wchs-girls-basketball-2026-12-10",
@@ -751,9 +738,10 @@
     "sport": "girls-basketball",
     "opponent": "Anaheim",
     "date": "2026-12-10",
-    "time": "6:30 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 66,
+    "them": 42
   },
   {
     "id": "wchs-girls-basketball-2026-12-11",
@@ -761,9 +749,10 @@
     "sport": "girls-basketball",
     "opponent": "Upland",
     "date": "2026-12-11",
-    "time": "5:15 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 54,
+    "them": 37
   },
   {
     "id": "wchs-girls-basketball-2026-12-19",
@@ -840,16 +829,6 @@
     "them": 2
   },
   {
-    "id": "wchs-boys-soccer-2026-11-19",
-    "school": "wchs",
-    "sport": "boys-soccer",
-    "opponent": "Whitney",
-    "date": "2026-11-19",
-    "time": "3:30 pm",
-    "home": false,
-    "status": "upcoming"
-  },
-  {
     "id": "wchs-boys-soccer-2026-11-20",
     "school": "wchs",
     "sport": "boys-soccer",
@@ -866,9 +845,10 @@
     "sport": "boys-soccer",
     "opponent": "Workman",
     "date": "2026-12-07",
-    "time": "3:30 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 0
   },
   {
     "id": "wchs-boys-soccer-2026-12-11",
@@ -876,9 +856,10 @@
     "sport": "boys-soccer",
     "opponent": "Oxford Academy",
     "date": "2026-12-11",
-    "time": "3:15 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 2
   },
   {
     "id": "wchs-girls-soccer-2026-12-03",
@@ -890,16 +871,6 @@
     "status": "final",
     "us": 10,
     "them": 1
-  },
-  {
-    "id": "wchs-girls-soccer-2026-12-09",
-    "school": "wchs",
-    "sport": "girls-soccer",
-    "opponent": "Rubidoux",
-    "date": "2026-12-09",
-    "time": "3:15 pm",
-    "home": true,
-    "status": "upcoming"
   },
   {
     "id": "lhhs-boys-basketball-2026-12-18",
@@ -928,9 +899,10 @@
     "sport": "girls-basketball",
     "opponent": "Loara",
     "date": "2026-12-07",
-    "time": "6:30 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 44,
+    "them": 10
   },
   {
     "id": "lhhs-girls-basketball-2026-12-10",
@@ -938,9 +910,10 @@
     "sport": "girls-basketball",
     "opponent": "Gahr",
     "date": "2026-12-10",
-    "time": "5:30 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 32,
+    "them": 54
   },
   {
     "id": "lhhs-girls-basketball-2026-12-14",
@@ -978,9 +951,10 @@
     "sport": "boys-soccer",
     "opponent": "Santiago",
     "date": "2026-12-09",
-    "time": "3:30 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 0,
+    "them": 0
   },
   {
     "id": "lhhs-boys-soccer-2026-12-11",
@@ -988,9 +962,10 @@
     "sport": "boys-soccer",
     "opponent": "Troy",
     "date": "2026-12-11",
-    "time": "8:00 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 0,
+    "them": 1
   },
   {
     "id": "lhhs-boys-soccer-2026-12-14",
@@ -1048,9 +1023,10 @@
     "sport": "girls-basketball",
     "opponent": "Los Altos",
     "date": "2026-12-05",
-    "time": "5:00 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 54,
+    "them": 37
   },
   {
     "id": "sonora-girls-basketball-2026-12-09",
@@ -1058,9 +1034,10 @@
     "sport": "girls-basketball",
     "opponent": "South Hills",
     "date": "2026-12-09",
-    "time": "5:00 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 64,
+    "them": 34
   },
   {
     "id": "sonora-girls-basketball-2026-12-12",
@@ -1089,7 +1066,9 @@
     "opponent": "La Serna",
     "date": "2026-12-09",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 1,
+    "them": 4
   },
   {
     "id": "wchs-boys-basketball-2026-12-05",
@@ -1097,9 +1076,10 @@
     "sport": "boys-basketball",
     "opponent": "San Marino",
     "date": "2026-12-05",
-    "time": "3:00 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 57,
+    "them": 71
   },
   {
     "id": "wchs-boys-basketball-2026-12-10",
@@ -1107,9 +1087,10 @@
     "sport": "boys-basketball",
     "opponent": "California School for the Deaf-Riverside",
     "date": "2026-12-10",
-    "time": "7:30 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 62,
+    "them": 38
   },
   {
     "id": "wchs-boys-basketball-2026-12-26",
@@ -1139,6 +1120,176 @@
     "date": "2026-12-30",
     "time": "6:00 pm",
     "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-soccer-2026-12-11",
+    "school": "sonora",
+    "sport": "boys-soccer",
+    "opponent": "Brea Olinda",
+    "date": "2026-12-11",
+    "home": true,
+    "status": "final",
+    "us": 4,
+    "them": 4
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-06",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "Pacifica",
+    "date": "2027-01-06",
+    "time": "5:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-08",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "Esperanza",
+    "date": "2027-01-08",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-05",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "Cypress",
+    "date": "2027-01-05",
+    "time": "7:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-09",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "St. Pius X-St. Matthias",
+    "date": "2027-01-09",
+    "time": "7:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-soccer-2026-12-14",
+    "school": "sonora",
+    "sport": "boys-soccer",
+    "opponent": "Orange",
+    "date": "2026-12-14",
+    "time": "3:00 pm",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-soccer-2026-12-18",
+    "school": "sonora",
+    "sport": "boys-soccer",
+    "opponent": "Santa Ana",
+    "date": "2026-12-18",
+    "time": "3:00 pm",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-basketball-2027-01-02",
+    "school": "sonora",
+    "sport": "boys-basketball",
+    "opponent": "Villa Park",
+    "date": "2027-01-02",
+    "time": "6:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-basketball-2027-01-06",
+    "school": "sonora",
+    "sport": "boys-basketball",
+    "opponent": "Milken",
+    "date": "2027-01-06",
+    "time": "5:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-boys-basketball-2027-01-08",
+    "school": "sonora",
+    "sport": "boys-basketball",
+    "opponent": "Foothill",
+    "date": "2027-01-08",
+    "time": "7:00 pm",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-boys-soccer-2027-01-08",
+    "school": "wchs",
+    "sport": "boys-soccer",
+    "opponent": "Valley Christian",
+    "date": "2027-01-08",
+    "time": "6:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2026-12-15",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Milken",
+    "date": "2026-12-15",
+    "time": "3:00 pm",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2026-12-17",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Jurupa Hills",
+    "date": "2026-12-17",
+    "time": "3:00 pm",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2026-12-21",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Buena Park",
+    "date": "2026-12-21",
+    "time": "11:00 am",
+    "home": true,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2026-12-29",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "San Jacinto Leadership Academy",
+    "date": "2026-12-29",
+    "time": "11:00 am",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-06",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Webb",
+    "date": "2027-01-06",
+    "time": "3:15 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-08",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Valley Christian",
+    "date": "2027-01-08",
+    "time": "3:15 pm",
+    "home": true,
     "status": "upcoming"
   }
 ]
