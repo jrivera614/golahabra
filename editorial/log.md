@@ -349,3 +349,7 @@ Format:
 - Flags: WCHS boys basketball vs San Marino (12/5) was a tournament game per MaxPreps (neutral site), CIF-SS says La Habra; left `home: false` as listed. Sonora boys basketball 12/18 Troy and 12/19 Mater Dei are marked tournament games on MaxPreps; we list them as home. MaxPreps and CIF-SS disagree on two earlier WCHS boys basketball scores (Indian Springs, River Springs; not in games.json).
 - Records (MaxPreps or CIF-SS): La Habra BB 8-4, GB 4-5, BS 1-2-2, GS 2-0-3. Sonora BB 6-1, GB 6-1, BS 0-2-2, GS 3-0. WCHS BB 7-4, GB 9-4, BS 3-0-2, GS 1-0.
 - Leads / follow-ups: confirm La Habra girls soccer vs Troy 12/9. Sonora girls basketball at Troy is today 3 pm. No playoff brackets yet (winter).
+
+## 2026-12-12 · daily city scan
+- Nothing new on the city site (checked since 12/11). Homepage and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as 12/11, no featured items or alerts. Agenda Center: nothing posted since the Dec 7 council agenda (12/3) and Dec 9 Community Services Commission agenda; no Planning Commission 12/14 agenda or cancellation, no Dec 21 council agenda, no Nov 2, Nov 16 or Dec 7 minutes. Destiny Agenda list still refused (robots.txt); search surfaced only older agendas.
+- Leads / follow-ups: Planning Commission 12/14 is still on the City calendar with no agenda two days out; it may be cancelled. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
