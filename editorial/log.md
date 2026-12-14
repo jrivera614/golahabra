@@ -357,3 +357,7 @@ Format:
 ## 2026-12-13 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older agendas and pages, nothing posted since 12/12.
 - Leads / follow-ups: next scan should recheck everything since 12/12. Planning Commission 12/14 still had no agenda or cancellation as of 12/12; it may be cancelled. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
+
+## 2026-12-14 · daily city scan
+- Nothing new found, but the scan was incomplete for the second day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and calendars, nothing posted since 12/12.
+- Leads / follow-ups: next scan should recheck everything since 12/12. Planning Commission 12/14 (tonight) had no agenda or cancellation as of 12/12; check whether it met. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
