@@ -367,3 +367,7 @@ Format:
 - Drafted: nothing. Published: no new events (no new Mayor's Community Calendar).
 - Skipped: official votes. Agenda Center still shows no minutes for Nov 2, Nov 16 or Dec 7, so the nitrous oxide, 11/16 and 12/7 recap drafts get no "Official votes" section yet.
 - Leads / follow-ups: Dec 21 agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes and a Mayor's Community Calendar. Next weekly council check (Tue 12/22) covers the 12/21 meeting.
+
+## 2026-12-15 · daily city scan
+- Nothing new on the city site (rechecked since 12/12, covering the incomplete 12/13 and 12/14 scans). Homepage (copy from 12/14) and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as before (Cookies with Mrs. Claus 12/19 and New Year's Noon 12/31 already on the calendar and in the family events post). Agenda Center (copy from 12/15): nothing posted since the Dec 9 Community Services Commission agenda; no Planning Commission 12/14 agenda or cancellation, no Dec 21 council agenda, no Nov 2, Nov 16 or Dec 7 minutes. Destiny Agenda list still refused (robots.txt).
+- Leads / follow-ups: Planning Commission 12/14 never posted an agenda, so it likely didn't meet, but no cancellation notice confirms it. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
