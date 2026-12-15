@@ -361,3 +361,9 @@ Format:
 ## 2026-12-14 · daily city scan
 - Nothing new found, but the scan was incomplete for the second day running: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and calendars, nothing posted since 12/12.
 - Leads / follow-ups: next scan should recheck everything since 12/12. Planning Commission 12/14 (tonight) had no agenda or cancellation as of 12/12; check whether it met. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
+
+## 2026-12-15 · weekly council check
+- No council meeting Mon 12/14 (second Monday; regular meetings are 12/7 and 12/21). Agenda Center shows no special meeting notice and nothing for council posted since the Dec 7 agenda (12/3). Search surfaced no 12/14 special meeting.
+- Drafted: nothing. Published: no new events (no new Mayor's Community Calendar).
+- Skipped: official votes. Agenda Center still shows no minutes for Nov 2, Nov 16 or Dec 7, so the nitrous oxide, 11/16 and 12/7 recap drafts get no "Official votes" section yet.
+- Leads / follow-ups: Dec 21 agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes and a Mayor's Community Calendar. Next weekly council check (Tue 12/22) covers the 12/21 meeting.
