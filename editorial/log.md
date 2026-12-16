@@ -378,3 +378,7 @@ Format:
 - Skipped: a search result about a police pursuit ending in a shooting and crash in La Habra (undated, crime story; not our beat). Sports left to the Saturday scores run.
 - Tips inbox: no mail to hello@golahabra.com since 12/9.
 - Leads / follow-ups: rerun events from the Dec 21 agenda's Mayor's Community Calendar once posted (likely holiday and January events). Live check of the Mega Mart and December family events posts still not done. Nov 2, Nov 16 and Dec 7 minutes still pending for the nitrous oxide, 11/16 and 12/7 drafts. Restaurant leads still open: ROL Hand Roll Bar, El Moro Churrería, La Guapa Taqueria Bar.
+
+## 2026-12-16 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and city pages, nothing posted since 12/15.
+- Leads / follow-ups: next scan should recheck everything since 12/15. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes and a Mayor's Community Calendar. Planning Commission 12/14 likely didn't meet (no agenda ever posted), still unconfirmed.
