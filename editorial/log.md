@@ -371,3 +371,10 @@ Format:
 ## 2026-12-15 · daily city scan
 - Nothing new on the city site (rechecked since 12/12, covering the incomplete 12/13 and 12/14 scans). Homepage (copy from 12/14) and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as before (Cookies with Mrs. Claus 12/19 and New Year's Noon 12/31 already on the calendar and in the family events post). Agenda Center (copy from 12/15): nothing posted since the Dec 9 Community Services Commission agenda; no Planning Commission 12/14 agenda or cancellation, no Dec 21 council agenda, no Nov 2, Nov 16 or Dec 7 minutes. Destiny Agenda list still refused (robots.txt).
 - Leads / follow-ups: Planning Commission 12/14 never posted an agenda, so it likely didn't meet, but no cancellation notice confirms it. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes.
+
+## 2026-12-16 · weekly editor run
+- Published: no new events. Every page fetch failed (fetch permission not answered in time): City homepage, Agenda Center, Chamber events calendar and golahabra.com/news/. Web search surfaced only older Mayor's Community Calendars (2025 to Feb 2026) and agendas, nothing posted since 12/15. The Dec 21 council agenda (with the next Mayor's Community Calendar) isn't due until about Thu 12/17.
+- Drafted: nothing. Nothing new could be confirmed this week, and the December family events, Mega Mart and Dec 7 council posts already cover what's current.
+- Skipped: a search result about a police pursuit ending in a shooting and crash in La Habra (undated, crime story; not our beat). Sports left to the Saturday scores run.
+- Tips inbox: no mail to hello@golahabra.com since 12/9.
+- Leads / follow-ups: rerun events from the Dec 21 agenda's Mayor's Community Calendar once posted (likely holiday and January events). Live check of the Mega Mart and December family events posts still not done. Nov 2, Nov 16 and Dec 7 minutes still pending for the nitrous oxide, 11/16 and 12/7 drafts. Restaurant leads still open: ROL Hand Roll Bar, El Moro Churrería, La Guapa Taqueria Bar.
