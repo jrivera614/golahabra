@@ -382,3 +382,7 @@ Format:
 ## 2026-12-16 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older agendas, minutes and city pages, nothing posted since 12/15.
 - Leads / follow-ups: next scan should recheck everything since 12/15. Dec 21 council agenda due around Thu 12/17, maybe with the Nov 2, Nov 16 and Dec 7 minutes and a Mayor's Community Calendar. Planning Commission 12/14 likely didn't meet (no agenda ever posted), still unconfirmed.
+
+## 2026-12-17 · daily city scan
+- Nothing new on the city site (checked since 12/15). Homepage and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as before (Cookies with Mrs. Claus 12/19, council 12/21, City Hall winter recess 12/24 to 12/31 already skipped as routine, New Year's Noon 12/31). Agenda Center (copy from early 12/17) shows nothing new for council or commissions since the Dec 9 Community Services Commission agenda; the Planning Commission and other lower sections weren't fully read. No Dec 21 council agenda yet. Destiny Agenda list still refused (robots.txt); search surfaced only older agendas.
+- Leads / follow-ups: Dec 21 council agenda likely posts later today (Thu 12/17), maybe with the Nov 2, Nov 16 and Dec 7 minutes and a Mayor's Community Calendar; next scan should check it.
