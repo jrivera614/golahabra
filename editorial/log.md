@@ -395,3 +395,4 @@ Format:
 
 ## 2026-12-18 · Justin approval
 - Published: "Council set to seat Medrano and Gomez and pick a new mayor on Dec. 21" (Justin replied "Approve", no edits).
+- Deploy: pushed 7160e46; local build includes the post. Live check of golahabra.com/news/ failed (fetch permission not answered in time); next run should recheck.
