@@ -4,7 +4,7 @@ dek: "Monday's meeting is the council's yearly reorganization, plus the official
 date: 2026-12-18
 category: City Hall
 author: Go La Habra
-draft: true
+draft: false
 ---
 
 The La Habra City Council meets Monday, Dec. 21, at 6:30 pm in the Council Chamber at City Hall, 100 E. La Habra Blvd. The chamber opens at 6 pm. The 5:30 pm closed session that night is cancelled. There are no public hearings on the agenda. Here's what's coming up.

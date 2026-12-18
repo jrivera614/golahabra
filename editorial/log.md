@@ -392,3 +392,6 @@ Format:
 - Skipped: warrants; Housing Authority 12/21 cancellation notice; Successor Agency, Civic Improvement Authority and Utility Authority 12/21 agendas (no business). Dec 21 Mayor's Community Calendar is a heading only, so no new events. Homepage (copy from 12/14) and News Flash unchanged (only the Dec 2025 library closure). Destiny Agenda list still refused (robots.txt).
 - Not used: the ordinance's actual term changes (staff report not read), who will be mayor (agenda doesn't say).
 - Leads / follow-ups: the published "Medrano and Gomez lead" election post promises an update when the count is final. The Dec 21 certification resolution should give official results; propose an update to Justin once certified totals are confirmed (OC Registrar or the adopted resolution). Nov 2, Nov 16 and Dec 7 minutes still not posted (not on the Dec 21 agenda). Planning Commission 12/14 never posted an agenda. Tuesday 12/22 council run covers outcomes.
+
+## 2026-12-18 · Justin approval
+- Published: "Council set to seat Medrano and Gomez and pick a new mayor on Dec. 21" (Justin replied "Approve", no edits).
