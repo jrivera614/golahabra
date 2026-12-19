@@ -406,3 +406,6 @@ Format:
 - Skipped tournament games (site unclear): La Habra girls soccer 12/19 Temple City and La Serna; La Habra girls basketball 12/21 Western, 12/22 Woodbridge; Sonora girls soccer 12/19 Muir; WCHS boys basketball 12/29 Burroughs.
 - Flags: Sonora boys basketball's MaxPreps page showed no season label or scores and lists 1/2 vs Villa Park 7 pm (we have at Villa Park 6 pm), 1/6 vs Yorba Linda and 1/9 at El Dorado instead of our 1/6 at Milken and 1/8 vs Foothill. Couldn't tell if it's current, so left ours as is. La Habra boys soccer vs Jordan (12/14): La Habra's page says "vs", Jordan's page says it was at Jordan; left as away.
 - Records (MaxPreps 26-27): La Habra GS 4-0-5, GB 4-7, BS 1-5-3. Sonora GS 4-0-2. WCHS BB 8-4, BS 3-0-2, GS 3-0-2.
+
+## 2026-12-19 · daily city scan
+- Nothing new on the city site (checked since 12/18). Homepage and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as before. Agenda Center: nothing posted after the Dec 21 agendas and Housing Authority cancellation (12/17). No minutes yet. Destiny Agenda list still refused (robots.txt).
