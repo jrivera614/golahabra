@@ -409,3 +409,7 @@ Format:
 
 ## 2026-12-19 · daily city scan
 - Nothing new on the city site (checked since 12/18). Homepage and News Flash unchanged (only the Dec 2025 library closure); upcoming events same as before. Agenda Center: nothing posted after the Dec 21 agendas and Housing Authority cancellation (12/17). No minutes yet. Destiny Agenda list still refused (robots.txt).
+
+## 2026-12-20 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older agendas and city pages, plus a News Flash "City Hall Closure Notice" (AID=691) that couldn't be opened; likely the routine winter recess closure 12/24 to 12/31, already skipped.
+- Leads / follow-ups: next scan should recheck everything since 12/19, including News Flash AID=691. Council meets Mon 12/21 (seating Medrano and Gomez, new mayor); Tuesday 12/22 council run covers outcomes. Certified election results from the 12/21 resolution could update the published election post (propose to Justin). Nov 2, Nov 16 and Dec 7 minutes still pending.
