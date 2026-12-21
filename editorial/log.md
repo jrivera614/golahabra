@@ -413,3 +413,7 @@ Format:
 ## 2026-12-20 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older agendas and city pages, plus a News Flash "City Hall Closure Notice" (AID=691) that couldn't be opened; likely the routine winter recess closure 12/24 to 12/31, already skipped.
 - Leads / follow-ups: next scan should recheck everything since 12/19, including News Flash AID=691. Council meets Mon 12/21 (seating Medrano and Gomez, new mayor); Tuesday 12/22 council run covers outcomes. Certified election results from the 12/21 resolution could update the published election post (propose to Justin). Nov 2, Nov 16 and Dec 7 minutes still pending.
+
+## 2026-12-21 · daily city scan
+- Nothing new found, but the scan was incomplete for the second day running: homepage, News Flash (including AID=691) and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older city pages and agendas, nothing posted since 12/19.
+- Leads / follow-ups: next scan should recheck everything since 12/19, including News Flash AID=691 (likely the routine 12/24 to 12/31 winter recess closure). Council meets tonight (Mon 12/21) to seat Medrano and Gomez and pick a mayor; Tuesday 12/22 council run covers outcomes. Certified election results could update the published election post (propose to Justin). Nov 2, Nov 16 and Dec 7 minutes still pending.
