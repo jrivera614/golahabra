@@ -423,3 +423,7 @@ Format:
 - Published: no new events. The Dec 21 Mayor's Community Calendar was a heading only when read 12/18; couldn't recheck.
 - Skipped: official votes. Search surfaced no minutes newer than May 18; Agenda Center unreadable this run. Nitrous oxide, 11/16, 12/7 and 12/21 drafts still have no "Official votes" section.
 - Leads / follow-ups: once the Agenda Center loads, check for a new mayor announcement and certified election totals (propose an update to the published election post). Recheck the 12/21 draft against the agenda's item pages before Justin publishes. Nov 2, Nov 16, Dec 7 and Dec 21 minutes still pending, likely on the Jan 19 agenda.
+
+## 2026-12-22 · daily city scan
+- Nothing new worth a story (checked since 12/19). Agenda Center: City Council and Housing Authority posted notices on 12/22 that the Jan 4, 2027 meetings are cancelled; routine holiday cancellation, skipped. No minutes posted yet. Homepage and News Flash unchanged (only the Dec 2025 library closure). News Flash AID=691 still failed to load.
+- Leads / follow-ups: with Jan 4 cancelled, the next council meeting should be in mid January; confirm the date from the Agenda Center before previewing it. Recheck AID=691 and watch for a new mayor announcement and certified election totals.
