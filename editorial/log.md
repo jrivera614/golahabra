@@ -417,3 +417,9 @@ Format:
 ## 2026-12-21 · daily city scan
 - Nothing new found, but the scan was incomplete for the second day running: homepage, News Flash (including AID=691) and Agenda Center fetches failed (fetch permission not answered in time). Web search surfaced only older city pages and agendas, nothing posted since 12/19.
 - Leads / follow-ups: next scan should recheck everything since 12/19, including News Flash AID=691 (likely the routine 12/24 to 12/31 winter recess closure). Council meets tonight (Mon 12/21) to seat Medrano and Gomez and pick a mayor; Tuesday 12/22 council run covers outcomes. Certified election results could update the published election post (propose to Justin). Nov 2, Nov 16 and Dec 7 minutes still pending.
+
+## 2026-12-22 · weekly council check
+- Drafted: "What the La Habra council took up Dec. 21: seating Medrano and Gomez and choosing a mayor for 2027" (City Hall, draft: true, council-2026-12-21.md). Written as "set to consider". This run couldn't reopen the agenda or item pages (Agenda Center fetches timed out on permission), so the draft uses only agenda facts already read on 12/18 for the published preview. No minutes, press release or coverage of outcomes found by search, so no new mayor named.
+- Published: no new events. The Dec 21 Mayor's Community Calendar was a heading only when read 12/18; couldn't recheck.
+- Skipped: official votes. Search surfaced no minutes newer than May 18; Agenda Center unreadable this run. Nitrous oxide, 11/16, 12/7 and 12/21 drafts still have no "Official votes" section.
+- Leads / follow-ups: once the Agenda Center loads, check for a new mayor announcement and certified election totals (propose an update to the published election post). Recheck the 12/21 draft against the agenda's item pages before Justin publishes. Nov 2, Nov 16, Dec 7 and Dec 21 minutes still pending, likely on the Jan 19 agenda.
