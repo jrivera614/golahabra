@@ -427,3 +427,10 @@ Format:
 ## 2026-12-22 · daily city scan
 - Nothing new worth a story (checked since 12/19). Agenda Center: City Council and Housing Authority posted notices on 12/22 that the Jan 4, 2027 meetings are cancelled; routine holiday cancellation, skipped. No minutes posted yet. Homepage and News Flash unchanged (only the Dec 2025 library closure). News Flash AID=691 still failed to load.
 - Leads / follow-ups: with Jan 4 cancelled, the next council meeting should be in mid January; confirm the date from the Agenda Center before previewing it. Recheck AID=691 and watch for a new mayor announcement and certified election totals.
+
+## 2026-12-23 · weekly editor run
+- Published: no new events. Every page fetch failed (fetch permission not answered in time): City homepage, Agenda Center, News Flash AID=691 and the Chamber site. Web search surfaced only older Mayor's Community Calendars (Dec 2025 to Feb 2026) and old Chamber listings, nothing for late Dec 2026 or January 2027. New Year's Noon (12/31) already on the calendar.
+- Drafted: nothing new. Nothing confirmable this week; the 12/21 council draft (from the 12/22 run) is still waiting on Justin.
+- Skipped: a citizenportal.ai item about Rose Espinosa being chosen mayor and José Medrano mayor pro tem. Undated in search results and looks like the Dec 2025 selection, not this week's; not used. Sports left to the Saturday scores run.
+- Tips inbox: no mail to hello@golahabra.com since 12/16.
+- Leads / follow-ups: still need the 2027 mayor pick and certified election totals from an official source (then propose an update to the published election post). Next council meeting is mid January (Jan 4 cancelled); its agenda should carry a new Mayor's Community Calendar. Restaurant leads still open: ROL Hand Roll Bar, El Moro Churrería, La Guapa Taqueria Bar.
