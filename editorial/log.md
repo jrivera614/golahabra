@@ -434,3 +434,7 @@ Format:
 - Skipped: a citizenportal.ai item about Rose Espinosa being chosen mayor and José Medrano mayor pro tem. Undated in search results and looks like the Dec 2025 selection, not this week's; not used. Sports left to the Saturday scores run.
 - Tips inbox: no mail to hello@golahabra.com since 12/16.
 - Leads / follow-ups: still need the 2027 mayor pick and certified election totals from an official source (then propose an update to the published election post). Next council meeting is mid January (Jan 4 cancelled); its agenda should carry a new Mayor's Community Calendar. Restaurant leads still open: ROL Hand Roll Bar, El Moro Churrería, La Guapa Taqueria Bar.
+
+## 2026-12-23 · daily city scan
+- Nothing new on the city site (checked since 12/22). Homepage live: News & Announcements still only the Dec 2025 library closure; upcoming events are the 12/24 to 12/31 City Hall winter recess closures and New Year's Noon (already on the calendar). News Flash AID=691 turned out to be the archived Dec 2025 City Hall closure notice, not new. Agenda Center only served a 12/21 cached copy (nothing after the Dec 21 postings); Destiny Agenda still refused (robots.txt). No 2027 mayor pick or certified election results posted.
+- Leads / follow-ups: recheck the Agenda Center live for the mid-January council agenda and Dec 21 outcomes.
