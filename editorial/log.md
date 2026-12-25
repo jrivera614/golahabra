@@ -441,3 +441,7 @@ Format:
 
 ## 2026-12-24 · daily city scan
 - Nothing new on the city site (checked since 12/23). Homepage (copy from 12/23) and News Flash unchanged (only the Dec 2025 library closure); upcoming events are the City Hall holiday and winter recess closures and New Year's Noon (already on the calendar). Agenda Center: nothing posted after the 12/22 Jan 4 cancellation notices; Planning Commission Jan 11 also cancelled (notice posted 11/18). No minutes, 2027 mayor pick or certified election results. Destiny Agenda still refused (robots.txt).
+
+## 2026-12-25 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash, Agenda Center and Destiny Agenda list all failed to load (fetch permission not answered in time). Web search surfaced only older city pages and Jan 2026 agendas, nothing posted since 12/24. City Hall is on winter recess through 12/31, so little is expected.
+- Leads / follow-ups: next scan should recheck everything since 12/24. Still watching for the mid-January council agenda, the 2027 mayor pick, certified election totals and the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
