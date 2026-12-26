@@ -499,9 +499,10 @@
     "sport": "girls-soccer",
     "opponent": "Ontario",
     "date": "2026-12-22",
-    "time": "10:00 am",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 1
   },
   {
     "id": "lhhs-girls-soccer-2026-12-23",
@@ -509,9 +510,10 @@
     "sport": "girls-soccer",
     "opponent": "Sunny Hills",
     "date": "2026-12-23",
-    "time": "11:00 am",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 0,
+    "them": 0
   },
   {
     "id": "lhhs-girls-soccer-2026-12-29",
@@ -670,9 +672,10 @@
     "sport": "girls-soccer",
     "opponent": "La Mirada",
     "date": "2026-12-22",
-    "time": "5:30 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 2,
+    "them": 1
   },
   {
     "id": "sonora-girls-soccer-2026-12-30",
@@ -940,9 +943,10 @@
     "sport": "girls-basketball",
     "opponent": "La Serna",
     "date": "2026-12-19",
-    "time": "1:30 pm",
     "home": false,
-    "status": "upcoming"
+    "status": "final",
+    "us": 21,
+    "them": 50
   },
   {
     "id": "lhhs-boys-soccer-2026-12-09",
@@ -1005,9 +1009,10 @@
     "sport": "boys-basketball",
     "opponent": "Troy",
     "date": "2026-12-22",
-    "time": "6:00 pm",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 55,
+    "them": 48
   },
   {
     "id": "lhhs-girls-basketball-2026-12-29",
@@ -1102,7 +1107,7 @@
     "opponent": "La Serna",
     "date": "2026-12-26",
     "time": "6:00 pm",
-    "home": false,
+    "home": true,
     "status": "upcoming"
   },
   {
@@ -1265,9 +1270,10 @@
     "sport": "girls-soccer",
     "opponent": "Buena Park",
     "date": "2026-12-21",
-    "time": "11:00 am",
     "home": true,
-    "status": "upcoming"
+    "status": "final",
+    "us": 5,
+    "them": 1
   },
   {
     "id": "wchs-girls-soccer-2026-12-29",
@@ -1486,5 +1492,198 @@
     "home": true,
     "status": "upcoming",
     "label": "League"
+  },
+  {
+    "id": "wchs-boys-basketball-2026-12-29",
+    "school": "wchs",
+    "sport": "boys-basketball",
+    "opponent": "Burroughs (Ridgecrest)",
+    "date": "2026-12-29",
+    "time": "4:30 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-12",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Heritage Christian",
+    "date": "2027-01-12",
+    "time": "2:30 pm",
+    "home": false,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-15",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Village Christian",
+    "date": "2027-01-15",
+    "time": "3:30 pm",
+    "home": false,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-20",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Maranatha",
+    "date": "2027-01-20",
+    "time": "5:30 pm",
+    "home": false,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-girls-soccer-2027-01-22",
+    "school": "wchs",
+    "sport": "girls-soccer",
+    "opponent": "Valley Christian",
+    "date": "2027-01-22",
+    "time": "6:00 pm",
+    "home": false,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-boys-soccer-2027-01-12",
+    "school": "wchs",
+    "sport": "boys-soccer",
+    "opponent": "Heritage Christian",
+    "date": "2027-01-12",
+    "time": "3:15 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-boys-soccer-2027-01-15",
+    "school": "wchs",
+    "sport": "boys-soccer",
+    "opponent": "Village Christian",
+    "date": "2027-01-15",
+    "time": "3:15 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-boys-soccer-2027-01-20",
+    "school": "wchs",
+    "sport": "boys-soccer",
+    "opponent": "Maranatha",
+    "date": "2027-01-20",
+    "time": "3:15 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "wchs-boys-soccer-2027-01-22",
+    "school": "wchs",
+    "sport": "boys-soccer",
+    "opponent": "Valley Christian",
+    "date": "2027-01-22",
+    "time": "3:15 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-13",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "El Modena",
+    "date": "2027-01-13",
+    "time": "5:00 pm",
+    "home": false,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-15",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "Sonora",
+    "date": "2027-01-15",
+    "time": "5:00 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-20",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "Garden Grove",
+    "date": "2027-01-20",
+    "time": "3:15 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "lhhs-boys-soccer-2027-01-22",
+    "school": "lhhs",
+    "sport": "boys-soccer",
+    "opponent": "Pacifica",
+    "date": "2027-01-22",
+    "time": "3:15 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-12",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "El Dorado",
+    "date": "2027-01-12",
+    "time": "7:00 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-14",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "Canyon",
+    "date": "2027-01-14",
+    "time": "7:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-19",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "Canyon",
+    "date": "2027-01-19",
+    "time": "7:00 pm",
+    "home": true,
+    "status": "upcoming",
+    "label": "League"
+  },
+  {
+    "id": "lhhs-boys-basketball-2027-01-22",
+    "school": "lhhs",
+    "sport": "boys-basketball",
+    "opponent": "Sonora",
+    "date": "2027-01-22",
+    "time": "6:00 pm",
+    "home": false,
+    "status": "upcoming"
+  },
+  {
+    "id": "sonora-girls-soccer-2027-01-05",
+    "school": "sonora",
+    "sport": "girls-soccer",
+    "opponent": "Los Altos",
+    "date": "2027-01-05",
+    "time": "6:30 pm",
+    "home": true,
+    "status": "upcoming"
   }
 ]
