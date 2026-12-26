@@ -456,3 +456,7 @@ Format:
 - Flags: Sunny Hills' page lists the 12/23 girls soccer game as a Sunny Hills home game "at Buena Park HS"; La Habra's page says at Sunny Hills. Left as away. Stale Sonora boys basketball page lists 1/15 at La Habra; La Habra's current page has 1/22 at Sonora (used that one). Sonora boys basketball 1/2, 1/6, 1/8 conflict from last week still unresolved.
 - Records (MaxPreps 26-27): La Habra BB 10-6, GB 5-10, BS 1-5-3, GS 7-0-6. Sonora GS 5-1-2. WCHS BB 8-4, BS 3-0-2, GS 6-0-2.
 - Leads / follow-ups: WCHS boys basketball vs La Serna is tonight. Retry the four unconfirmed basketball games next week.
+
+## 2026-12-26 · daily city scan
+- Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed again (fetch permission not answered in time). Web search surfaced only older city pages, agendas and Mayor's Community Calendars, nothing posted since 12/24. City Hall is on winter recess through 12/31.
+- Leads / follow-ups: next scan should recheck everything since 12/24. Still watching for the mid-January council agenda, the 2027 mayor pick, certified election totals and the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
