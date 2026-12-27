@@ -460,3 +460,8 @@ Format:
 ## 2026-12-26 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed again (fetch permission not answered in time). Web search surfaced only older city pages, agendas and Mayor's Community Calendars, nothing posted since 12/24. City Hall is on winter recess through 12/31.
 - Leads / follow-ups: next scan should recheck everything since 12/24. Still watching for the mid-January council agenda, the 2027 mayor pick, certified election totals and the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
+
+## 2026-12-27 · daily city scan
+- Updated draft: "What the La Habra council took up Dec. 21" (council-2026-12-21.md, still draft: true). The City's City Council page now lists Jim Gomez as Mayor and Daren Nigsarian as Mayor Pro Tem (Medrano, Espinoza and Lampkin as members; bio files named "2027"), so the draft now names them and links that page. Vote counts still wait on minutes.
+- Checked since 12/24. Homepage, News Flash and Agenda Center fetches failed again (fetch permission not answered in time). Pages reached via search: Press Releases (newest are routine police DUI/OTS releases 12/9 and 12/15, skipped), 2026 Public Hearing Notices (nothing after the Oct 12 Planning Commission hearing), City Council page (above).
+- Leads / follow-ups: certified election totals still not found from an official source (then propose the update to the published "Medrano and Gomez lead" post). Confirm the mid-January council date (draft says Tue 1/19, unconfirmed this run). Nov 2, Nov 16, Dec 7 and Dec 21 minutes still pending. Next scan should recheck homepage, News Flash and Agenda Center since 12/24.
