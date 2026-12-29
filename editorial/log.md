@@ -476,3 +476,7 @@ Format:
 - Skipped: official votes. Search surfaced no minutes newer than May 2026, so the nitrous oxide, 11/16, 12/7 and 12/21 drafts still have no "Official votes" section.
 - Pages: opened two old Agenda Center PDFs found by search (Mar 2, 2026 special meeting minutes; Jul 21, 2025 agenda), neither has links. The Agenda Center listing failed (fetch permission not answered in time), so 12/28 and the minutes were checked by search only.
 - Leads / follow-ups: mid-January council date still unconfirmed; that agenda should carry a new Mayor's Community Calendar and likely the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
+
+## 2026-12-29 · daily city scan
+- Nothing new on the city site (checked since 12/24). Opened: site map (live), homepage (stored copy from 12/28 evening: News & Announcements still only the Dec 2025 library closure; upcoming events are the 12/24 to 12/31 City Hall closures and New Year's Noon, already on the calendar; no meetings listed this month), News Flash list (only the Dec 17, 2025 library closure). Failed (fetch permission not answered in time): Press Releases, Construction Alerts, Agendas and Minutes (1285), Archived Council Meetings (356); no Agenda Center link found. Search surfaced only Jan to May 2026 agendas, nothing for January 2027.
+- Leads / follow-ups: still watching for the mid-January council agenda (date unconfirmed), certified election totals and the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
