@@ -469,3 +469,10 @@ Format:
 ## 2026-12-28 · daily city scan
 - Nothing new found, but the scan was incomplete: homepage, News Flash and Agenda Center fetches failed again (fetch permission not answered in time). Web search surfaced only older city pages, agendas (newest Destiny seq found is 1027, the May 18 council agenda) and Mayor's Community Calendars, nothing posted since 12/24. City Hall is on winter recess through 12/31.
 - Leads / follow-ups: next scan should recheck homepage, News Flash and Agenda Center since 12/24. Still watching for the mid-January council agenda (date unconfirmed), certified election totals and the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
+
+## 2026-12-29 · weekly council check
+- No council meeting Mon 12/28 (fourth Monday; City Hall on winter recess through 12/31). Search turned up no special meeting notice for 12/28. Next regular meeting Jan 4 is cancelled (notice posted 12/22).
+- Drafted: nothing. Published: no new events (no new Mayor's Community Calendar).
+- Skipped: official votes. Search surfaced no minutes newer than May 2026, so the nitrous oxide, 11/16, 12/7 and 12/21 drafts still have no "Official votes" section.
+- Pages: opened two old Agenda Center PDFs found by search (Mar 2, 2026 special meeting minutes; Jul 21, 2025 agenda), neither has links. The Agenda Center listing failed (fetch permission not answered in time), so 12/28 and the minutes were checked by search only.
+- Leads / follow-ups: mid-January council date still unconfirmed; that agenda should carry a new Mayor's Community Calendar and likely the Nov 2, Nov 16, Dec 7 and Dec 21 minutes.
